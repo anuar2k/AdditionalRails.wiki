@@ -1,6 +1,6 @@
 ### Welcome to the AdditionalRails wiki!
 
-On this page you will find everything about AdditionalRails. This module is an extension of [Rails](https://github.com/Terasology/Rails), so if you're not familiar with the carts and stuff - check out that addon first.
+On this site you will find everything about AdditionalRails. This module is an extension of [Rails](https://github.com/Terasology/Rails), so if you're not familiar with the carts and stuff - check out that addon first.
 
 _Note: Currently, the only way to obtain the content provided by this module ingame is to spawn the new items using `give xxx` command._
 
