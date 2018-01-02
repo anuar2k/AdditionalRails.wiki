@@ -13,4 +13,4 @@
   - [[Signal Switch]]
   - [[Activator Rail]]
 ### Dev's corner
-- [[How to use Activator Rail's system]]
+- [[Make your own activable cart]]
