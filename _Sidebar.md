@@ -6,6 +6,7 @@
 - Rails
   - [[Booster Rail]]
   - [[One-way Booster Rail]]
+  - [[Friction Rail]]
 - Switches
   - [[Lever Switch]]
   - [[Signal Switch]]
