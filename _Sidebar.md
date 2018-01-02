@@ -1,5 +1,5 @@
 ### [[Home]]
-### Features
+### Content
 - Carts
   - [[Locomotive Cart]]
   - [[Explosive Cart]]
