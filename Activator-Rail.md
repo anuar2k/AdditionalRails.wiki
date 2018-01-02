@@ -1,4 +1,4 @@
-**Activator Rail** is used to trigger some actions on carts. When a cart enters or leaves an Activator Rail, an event is sent. Check out the [[How to make an activable cart]] tutorial to implement your own cart using this system!
+**Activator Rail** is used to trigger some actions on carts. When a cart enters or leaves an Activator Rail, an event is sent. Check out the "[[Make your own activable cart]]" tutorial to implement your own cart using this system!
 
 **To get an Activator Rail**, enter `give activatorrail` into the console.
 
