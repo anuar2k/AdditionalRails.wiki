@@ -4,4 +4,4 @@
 
 ![](https://github.com/anuar2k/AdditionalRails/blob/fork3/activatorrail.jpg)
 
-_This thing lets players do cool things. Take a look at [[Explosive Cart]]._
+_Take a look at [[Explosive Cart]]. It uses this rail to light the fuse._
