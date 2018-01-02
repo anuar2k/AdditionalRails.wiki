@@ -1,4 +1,4 @@
-**An Explosive Cart** is a cart which explodes upon activation by the [[Activator Rail]], after the delay set by the player.
+**An Explosive Cart** is a cart which explodes upon activation by an [[Activator Rail]], after the delay set by the player.
 
 **To get the cart**, enter `give explosivecartitem` into your console. The default delay, after which the cart explodes is 4 seconds, but you can change it! Use "Use Target" button when pointing at the Explosive Cart to open a menu, where you can set the fuse's length.
 
