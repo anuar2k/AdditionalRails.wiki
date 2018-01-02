@@ -1,6 +1,6 @@
-A **One-way Booster Rail** is very similiar to [[Booster Rail]] besides the fact, that carts coming from one direction will have their velocity increased, but from the other side of the rail - decreased.
+**One-way Booster Rail** is very similiar to [[Booster Rail]] besides the fact, that carts coming from one direction will have their velocity increased, but from the other side of the rail - decreased.
 
-To get a **One-way Booster Rail**, enter `give onewayboosterrail` to the console.
+To get an **One-way Booster Rail**, enter `give onewayboosterrail` to the console.
 
 The arrow on the rail's texture shows the direction in which carts will be boosted.
 
