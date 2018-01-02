@@ -4,4 +4,4 @@
 
 ![fuse ui screen](https://github.com/anuar2k/AdditionalRails/blob/fork3/fuse%20ui%20screen.png)
 
-**To light the fuse**, push the cart over the [[Activator Rail]] and watch the cart explode! :D
+**To light the fuse**, push the cart over the [[Activator Rail]] and wait for the result... ;)
