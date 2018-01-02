@@ -1,4 +1,4 @@
-A **Friction Rail** is the opposite of [[Booster Rail]]. It slows down carts passing through it.
+**Friction Rail** is the opposite of [[Booster Rail]]. It slows down carts passing through it.
 
 **To get a Friction Rail**, enter `give frictionrail` into the console.
 
