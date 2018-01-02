@@ -1,6 +1,6 @@
-**The Locomotive Cart** is an essential cart for all trains. You can hook the loco together with other carts using Wrench to make your own trains sufficient for your needs!
+**Locomotive Cart** is an essential cart for all trains. You can hook the loco together with other carts using Wrench to make your own trains sufficient for your needs!
 
-**To get the Locomotive Cart**, enter `give locoitem` into your console. It has an icon, which looks like this:
+**To get a Locomotive Cart**, enter `give locoitem` into your console. It has an icon, which looks like this:
 
 ![loco icon](https://github.com/anuar2k/AdditionalRails/blob/fork3/loco.png)
 
