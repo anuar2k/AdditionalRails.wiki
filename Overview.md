@@ -6,6 +6,6 @@ _Note: Currently, the only way to obtain the content provided by this module ing
 
 ### How to try this module out?
 
-To get into AdditionalRails, you need to download this module first. If you're a player, get into the new world creator.  Next click the "Modules..." button and search for AdditionalRails. Make sure "Local only" checkbox is unchecked. After selecting the module, click "Download" and you're good to go!
+To get into AdditionalRails, you need to download this module first. If you're a player, get into the new world creator.  Next click the "Modules..." button and search for AdditionalRails. Make sure "Local only" checkbox is unchecked. After selecting the module, click "Download", wait a few seconds, click "Activate" button and you're good to go!
 
 _If you're a developer, you can get the module by using groovyw utility. Enter `groovy module recurse AdditionalRails` into your console - it will get AdditionalRails together with all the dependencies :)_
