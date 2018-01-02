@@ -6,4 +6,4 @@ To open the cart's inventory, use "Use Target" when pointing your crosshair at t
 
 ![](https://github.com/anuar2k/AdditionalRails/blob/fork3/tracklayercart.jpg)
 
-_A train with carts hooked together this way (notice the loco's heading) could be used in a tunnel digged by the player to build a track with no nearly effort._
+_A train with carts hooked together this way (notice the loco's heading) could be used in a tunnel digged by the player to build a track with no effort._
