@@ -6,6 +6,6 @@
 
 Spawn the cart the same way you do with other carts and voilà!
 
-To activate the loco, point the crosshair at the Locomotive and press "Use Target" button (usually 'E' key). To stop the loco, press "Use target" button again!
+To activate the loco, point the crosshair at the Locomotive and press "Use Target" button (usually 'E' key). To stop the loco, press "Use Target" button again!
 
 ![screenshot](https://github.com/anuar2k/AdditionalRails/blob/fork3/loco%20hooked%20with%20a%20cart.jpg)
