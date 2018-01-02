@@ -4,7 +4,7 @@ On this page you will find everything about AdditionalRails. This module is an e
 
 _Note: Currently, the only way to obtain the content provided by this module ingame is to spawn the new items using `give xxx` command._
 
-### How to try out this module?
+### How to try this module out?
 
 To get into AdditionalRails, you need to download this module first. If you're a player, get into the new world creator.  Next click the "Modules..." button and search for AdditionalRails. Make sure "Local only" checkbox is unchecked. After selecting the module, click "Download" and you're good to go!
 
